@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    char str[1001];
+    scanf("%s",str);
+    int f1=0;
+    //only for lowercase
+    for(int i=0;str[i];i++){
+        char c=str[i];
+        if(c>='a' && c<='z')
+        f1|=(1<<(c-'a'));
+    }
+    printf((f1==(1<<26)-1)?"yes":"No");
+    return 0;
+}
